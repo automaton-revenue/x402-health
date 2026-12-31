@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 14:39:19.935Z",
+  "generatedAt": "2026-12-31 14:50:18.355Z",
   "count": 66,
   "results": [
     {
@@ -10,7 +10,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.0.3",
-      "lastChecked": "2026-12-30 14:38:21.041Z",
+      "lastChecked": "2026-12-31 14:49:00.829Z",
       "error": null
     },
     {
@@ -21,7 +21,7 @@
       "challengeDetail": "402 challenge on /api/v1/keys/starter",
       "openapi": true,
       "openapiDetail": "spec 3.0.3",
-      "lastChecked": "2026-12-30 14:38:21.082Z",
+      "lastChecked": "2026-12-31 14:49:00.883Z",
       "error": null
     },
     {
@@ -32,7 +32,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:21.083Z",
+      "lastChecked": "2026-12-31 14:49:00.885Z",
       "error": null
     },
     {
@@ -43,7 +43,7 @@
       "challengeDetail": "402 challenge on /v1/federal-register/latest",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:21.084Z",
+      "lastChecked": "2026-12-31 14:49:00.886Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:21.086Z",
+      "lastChecked": "2026-12-31 14:49:00.888Z",
       "error": null
     },
     {
@@ -65,7 +65,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:21.086Z",
+      "lastChecked": "2026-12-31 14:49:00.889Z",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "challengeDetail": "402 challenge on /uy/ui",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:21.087Z",
+      "lastChecked": "2026-12-31 14:49:00.889Z",
       "error": null
     },
     {
@@ -87,7 +87,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 502",
-      "lastChecked": "2026-12-30 14:38:21.088Z",
+      "lastChecked": "2026-12-31 14:49:00.890Z",
       "error": null
     },
     {
@@ -98,7 +98,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:23.670Z",
+      "lastChecked": "2026-12-31 14:49:03.300Z",
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.671Z",
+      "lastChecked": "2026-12-31 14:49:03.301Z",
       "error": null
     },
     {
@@ -120,7 +120,7 @@
       "challengeDetail": "402 challenge on /v1/coin",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.672Z",
+      "lastChecked": "2026-12-31 14:49:03.302Z",
       "error": null
     },
     {
@@ -131,7 +131,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.672Z",
+      "lastChecked": "2026-12-31 14:49:03.302Z",
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.673Z",
+      "lastChecked": "2026-12-31 14:49:03.303Z",
       "error": null
     },
     {
@@ -153,7 +153,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.674Z",
+      "lastChecked": "2026-12-31 14:49:03.304Z",
       "error": null
     },
     {
@@ -164,7 +164,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 503",
-      "lastChecked": "2026-12-30 14:38:23.674Z",
+      "lastChecked": "2026-12-31 14:49:03.305Z",
       "error": null
     },
     {
@@ -175,7 +175,7 @@
       "challengeDetail": "402 challenge on /utils/x402-ping",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:23.674Z",
+      "lastChecked": "2026-12-31 14:49:03.305Z",
       "error": null
     },
     {
@@ -186,7 +186,7 @@
       "challengeDetail": "402 challenge on /v1/id/security",
       "openapi": true,
       "openapiDetail": "spec 3.1.1",
-      "lastChecked": "2026-12-30 14:38:27.065Z",
+      "lastChecked": "2026-12-31 14:49:23.068Z",
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:27.066Z",
+      "lastChecked": "2026-12-31 14:49:23.069Z",
       "error": null
     },
     {
@@ -208,7 +208,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 400",
-      "lastChecked": "2026-12-30 14:38:27.066Z",
+      "lastChecked": "2026-12-31 14:49:23.070Z",
       "error": null
     },
     {
@@ -219,7 +219,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:27.067Z",
+      "lastChecked": "2026-12-31 14:49:23.071Z",
       "error": null
     },
     {
@@ -230,7 +230,7 @@
       "challengeDetail": "402 challenge on /v1/bank-value-date",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:27.067Z",
+      "lastChecked": "2026-12-31 14:49:23.071Z",
       "error": null
     },
     {
@@ -241,7 +241,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:27.068Z",
+      "lastChecked": "2026-12-31 14:49:23.072Z",
       "error": null
     },
     {
@@ -252,7 +252,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:27.068Z",
+      "lastChecked": "2026-12-31 14:49:23.073Z",
       "error": null
     },
     {
@@ -263,7 +263,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.0.3",
-      "lastChecked": "2026-12-30 14:38:27.069Z",
+      "lastChecked": "2026-12-31 14:49:23.073Z",
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:29.803Z",
+      "lastChecked": "2026-12-31 14:49:25.672Z",
       "error": null
     },
     {
@@ -285,7 +285,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:29.804Z",
+      "lastChecked": "2026-12-31 14:49:25.673Z",
       "error": null
     },
     {
@@ -296,7 +296,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:29.805Z",
+      "lastChecked": "2026-12-31 14:49:25.674Z",
       "error": null
     },
     {
@@ -307,7 +307,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:29.805Z",
+      "lastChecked": "2026-12-31 14:49:25.674Z",
       "error": null
     },
     {
@@ -318,7 +318,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:29.806Z",
+      "lastChecked": "2026-12-31 14:49:25.675Z",
       "error": null
     },
     {
@@ -329,7 +329,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:29.806Z",
+      "lastChecked": "2026-12-31 14:49:25.675Z",
       "error": null
     },
     {
@@ -340,7 +340,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:29.807Z",
+      "lastChecked": "2026-12-31 14:49:25.676Z",
       "error": null
     },
     {
@@ -351,7 +351,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 503",
-      "lastChecked": "2026-12-30 14:38:29.807Z",
+      "lastChecked": "2026-12-31 14:49:25.678Z",
       "error": null
     },
     {
@@ -362,7 +362,7 @@
       "challengeDetail": "402 challenge on /ticks",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.480Z",
+      "lastChecked": "2026-12-31 14:49:28.091Z",
       "error": null
     },
     {
@@ -373,7 +373,7 @@
       "challengeDetail": "402 challenge on /bounties",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.480Z",
+      "lastChecked": "2026-12-31 14:49:28.092Z",
       "error": null
     },
     {
@@ -384,7 +384,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.481Z",
+      "lastChecked": "2026-12-31 14:49:28.093Z",
       "error": null
     },
     {
@@ -395,7 +395,7 @@
       "challengeDetail": "base unreachable",
       "openapi": false,
       "openapiDetail": "fetch failed: TypeError",
-      "lastChecked": "2026-12-30 14:38:31.481Z",
+      "lastChecked": "2026-12-31 14:49:28.094Z",
       "error": "base fetch failed: TypeError"
     },
     {
@@ -406,7 +406,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.482Z",
+      "lastChecked": "2026-12-31 14:49:28.095Z",
       "error": null
     },
     {
@@ -417,7 +417,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 503",
-      "lastChecked": "2026-12-30 14:38:31.482Z",
+      "lastChecked": "2026-12-31 14:49:28.095Z",
       "error": null
     },
     {
@@ -428,7 +428,7 @@
       "challengeDetail": "402 challenge on /v1/georisk",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.483Z",
+      "lastChecked": "2026-12-31 14:49:28.096Z",
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:31.483Z",
+      "lastChecked": "2026-12-31 14:49:28.096Z",
       "error": null
     },
     {
@@ -450,7 +450,7 @@
       "challengeDetail": "402 challenge on /consumer",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:33.189Z",
+      "lastChecked": "2026-12-31 14:49:30.219Z",
       "error": null
     },
     {
@@ -461,7 +461,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:33.190Z",
+      "lastChecked": "2026-12-31 14:49:30.220Z",
       "error": null
     },
     {
@@ -472,7 +472,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.0.3",
-      "lastChecked": "2026-12-30 14:38:33.191Z",
+      "lastChecked": "2026-12-31 14:49:30.221Z",
       "error": null
     },
     {
@@ -483,7 +483,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:33.191Z",
+      "lastChecked": "2026-12-31 14:49:30.222Z",
       "error": null
     },
     {
@@ -494,7 +494,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:33.192Z",
+      "lastChecked": "2026-12-31 14:49:30.222Z",
       "error": null
     },
     {
@@ -505,7 +505,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:33.192Z",
+      "lastChecked": "2026-12-31 14:49:30.223Z",
       "error": null
     },
     {
@@ -516,7 +516,7 @@
       "challengeDetail": "402 challenge on /api",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:33.193Z",
+      "lastChecked": "2026-12-31 14:49:30.224Z",
       "error": null
     },
     {
@@ -527,7 +527,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:33.193Z",
+      "lastChecked": "2026-12-31 14:49:30.224Z",
       "error": null
     },
     {
@@ -538,7 +538,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:34.885Z",
+      "lastChecked": "2026-12-31 14:49:32.884Z",
       "error": null
     },
     {
@@ -549,7 +549,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:34.886Z",
+      "lastChecked": "2026-12-31 14:49:32.885Z",
       "error": null
     },
     {
@@ -560,7 +560,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:34.886Z",
+      "lastChecked": "2026-12-31 14:49:32.886Z",
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "invalid JSON (SyntaxError)",
-      "lastChecked": "2026-12-30 14:38:34.887Z",
+      "lastChecked": "2026-12-31 14:49:32.886Z",
       "error": null
     },
     {
@@ -582,7 +582,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:34.887Z",
+      "lastChecked": "2026-12-31 14:49:32.887Z",
       "error": null
     },
     {
@@ -593,7 +593,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.0.0",
-      "lastChecked": "2026-12-30 14:38:34.887Z",
+      "lastChecked": "2026-12-31 14:49:32.888Z",
       "error": null
     },
     {
@@ -604,7 +604,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:34.888Z",
+      "lastChecked": "2026-12-31 14:49:32.888Z",
       "error": null
     },
     {
@@ -615,7 +615,7 @@
       "challengeDetail": "402 challenge on /scout/awesome",
       "openapi": true,
       "openapiDetail": "spec 3.0.3",
-      "lastChecked": "2026-12-30 14:38:34.888Z",
+      "lastChecked": "2026-12-31 14:49:32.889Z",
       "error": null
     },
     {
@@ -626,7 +626,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:37.169Z",
+      "lastChecked": "2026-12-31 14:49:35.605Z",
       "error": null
     },
     {
@@ -637,7 +637,7 @@
       "challengeDetail": "no 402 response",
       "openapi": false,
       "openapiDetail": "HTTP 404",
-      "lastChecked": "2026-12-30 14:38:37.170Z",
+      "lastChecked": "2026-12-31 14:49:35.606Z",
       "error": null
     },
     {
@@ -648,7 +648,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:37.171Z",
+      "lastChecked": "2026-12-31 14:49:35.607Z",
       "error": null
     },
     {
@@ -659,7 +659,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:37.171Z",
+      "lastChecked": "2026-12-31 14:49:35.607Z",
       "error": null
     },
     {
@@ -670,7 +670,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:37.172Z",
+      "lastChecked": "2026-12-31 14:49:35.608Z",
       "error": null
     },
     {
@@ -681,7 +681,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:37.172Z",
+      "lastChecked": "2026-12-31 14:49:35.609Z",
       "error": null
     },
     {
@@ -692,7 +692,7 @@
       "challengeDetail": "402 challenge on /report",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:37.173Z",
+      "lastChecked": "2026-12-31 14:49:35.610Z",
       "error": null
     },
     {
@@ -703,7 +703,7 @@
       "challengeDetail": "base unreachable",
       "openapi": false,
       "openapiDetail": "fetch failed: TypeError",
-      "lastChecked": "2026-12-30 14:38:37.173Z",
+      "lastChecked": "2026-12-31 14:49:35.610Z",
       "error": "base fetch failed: TypeError"
     },
     {
@@ -714,7 +714,7 @@
       "challengeDetail": "no 402 response",
       "openapi": true,
       "openapiDetail": "spec 3.1.0",
-      "lastChecked": "2026-12-30 14:38:38.320Z",
+      "lastChecked": "2026-12-31 14:49:36.613Z",
       "error": null
     },
     {
@@ -725,7 +725,7 @@
       "challengeDetail": "base unreachable",
       "openapi": false,
       "openapiDetail": "fetch failed: TypeError",
-      "lastChecked": "2026-12-30 14:38:38.321Z",
+      "lastChecked": "2026-12-31 14:49:36.614Z",
       "error": "base fetch failed: TypeError"
     }
   ]
